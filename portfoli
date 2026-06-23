@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <h1>Sweety M</h1>
+    <p>BTech IT Student | Aspiring Backend Developer</p>
+
+    <h2>About Me</h2>
+    <p>I am a 3rd year BTech IT student interested in Backend Development.</p>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Java</li>
+        <li>MySQL</li>
+        <li>HTML</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul>
+        <li>Student Management System</li>
+        <li>Portfolio Website</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Email: yourmail@example.com</p>
+
+</body>
+</html>
